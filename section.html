@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Section - AI and Analytics</title>
+    <link rel="stylesheet" href="../static/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/github.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>AI and Analytics</h2>
+                <button id="sidebar-toggle" class="mobile-only">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p class="progress-text">Course Progress: <span id="progress-percentage">0%</span></p>
+            </div>
+            <nav class="course-navigation">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="section.html?id=section1" id="nav-section1"><i class="fas fa-database"></i> 1. Fundamentals of Big Data</a></li>
+                    <li><a href="section.html?id=section2" id="nav-section2"><i class="fas fa-server"></i> 2. Data Warehousing</a></li>
+                    <li><a href="section.html?id=section3" id="nav-section3"><i class="fas fa-chart-bar"></i> 3. Story Telling with Data</a></li>
+                    <li><a href="section.html?id=section4" id="nav-section4"><i class="fas fa-filter"></i> 4. Data Preprocessing</a></li>
+                    <li><a href="section.html?id=section5" id="nav-section5"><i class="fas fa-chart-pie"></i> 5. Visualization Methods</a></li>
+                    <li><a href="section.html?id=section6" id="nav-section6"><i class="fas fa-brain"></i> 6. Machine Learning</a></li>
+                    <li><a href="section.html?id=section7" id="nav-section7"><i class="fas fa-robot"></i> 7. Artificial Intelligence</a></li>
+                    <li><a href="section.html?id=section8" id="nav-section8"><i class="fas fa-chart-line"></i> 8. Predictive Analytics</a></li>
+                    <li><a href="glossary.html"><i class="fas fa-book"></i> Glossary</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <button id="mobile-menu-toggle" class="mobile-only">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 id="section-title">Loading Section...</h1>
+            </header>
+
+            <div class="content-wrapper">
+                <div class="section-content-card">
+                    <div class="section-header" id="section-header">
+                        <h2 id="section-heading">Loading...</h2>
+                        <p id="section-subtitle">Please wait while the content loads.</p>
+                    </div>
+                    
+                    <div class="section-body">
+                        <div id="section-content" class="section-content">
+                            <!-- Content will be loaded here -->
+                            <div class="loading-spinner">
+                                <i class="fas fa-circle-notch fa-spin"></i>
+                            </div>
+                        </div>
+                        
+                        <div id="knowledge-check" class="knowledge-check hidden">
+                            <h3>Knowledge Check</h3>
+                            <p>Test your understanding of the concepts covered in this section.</p>
+                            <div id="knowledge-check-questions">
+                                <!-- Questions will be loaded here -->
+                            </div>
+                        </div>
+                        
+                        <div id="sql-exercise" class="sql-exercise hidden">
+                            <h3>SQL Exercise</h3>
+                            <p>Practice your SQL skills with this interactive exercise.</p>
+                            <div class="sql-exercise-content" id="sql-exercise-content">
+                                <!-- SQL exercise will be loaded here -->
+                            </div>
+                        </div>
+                        
+                        <div class="section-navigation">
+                            <a href="#" id="prev-section" class="btn-secondary"><i class="fas fa-arrow-left"></i> Previous Section</a>
+                            <a href="#" id="next-section" class="btn-primary">Next Section <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="page-footer">
+                <p>&copy; 2025 AI and Analytics Course. All rights reserved.</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../static/js/main.js"></script>
+    <script src="../static/js/course-data.js"></script>
+    <script src="../static/js/progress-tracker.js"></script>
+    <script src="../static/js/interactive-elements.js"></script>
+</body>
+</html>

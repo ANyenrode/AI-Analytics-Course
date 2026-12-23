@@ -1,0 +1,23 @@
+from flask import Flask, render_template, send_from_directory
+import os
+ 
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    return render_template('index.html')
+
+@app.route('/section.html')
+def section():
+    return render_template('section.html')
+
+@app.route('/glossary.html')
+def glossary():
+    return render_template('glossary.html')
+
+@app.route('/static/<path:path>')
+def serve_static(path):
+    return send_from_directory('static', path)
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=7860, debug=True)
